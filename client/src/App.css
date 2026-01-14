@@ -1,0 +1,18 @@
+body { margin: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f2f5; }
+.container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+header { text-align: center; margin-bottom: 30px; }
+header h1 { color: #1a73e8; margin: 0; }
+
+.main-content { display: flex; gap: 20px; flex-wrap: wrap; }
+.card { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); flex: 1; min-width: 300px; }
+
+.admin-panel { border-top: 5px solid #ff6b6b; } /* Admin section has a red top border */
+input { width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #ddd; border-radius: 5px; box-sizing: border-box; }
+.row { display: flex; gap: 10px; }
+
+.btn-primary { width: 100%; padding: 10px; background: #1a73e8; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+.btn-secondary { width: 100%; padding: 10px; background: #2c3e50; color: white; border: none; border-radius: 5px; cursor: pointer; }
+.btn-primary:hover { background: #1557b0; }
+
+.flight-item { display: flex; justify-content: space-between; align-items: center; padding: 10px; border-bottom: 1px solid #eee; }
+.flight-price { text-align: right; color: #2ecc71; font-size: 1.2em; }
